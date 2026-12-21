@@ -20,7 +20,7 @@
         <div class="card p-6 mb-6 flex flex-col md:flex-row justify-between items-center shadow-lg border-b-4 border-blue-500">
             <div>
                 <h1 class="text-3xl font-black text-white mb-2">HK Quant Master V4.1 <span class="text-blue-500">技財雙重掃描器</span></h1>
-                <p class="text-slate-400 text-sm">技術面發掘買點，基本面鎖定底氣 | 最後更新：2026-12-20 14:44</p>
+                <p class="text-slate-400 text-sm">技術面發掘買點，基本面鎖定底氣 | 最後更新：2026-12-21 18:07</p>
             </div>
             <div class="mt-4 md:mt-0 text-right bg-slate-900 p-4 rounded-lg border border-slate-700">
                 <p class="text-xs text-slate-400 mb-1">自動判斷當前大盤狀態</p>
@@ -31,51 +31,11 @@
 
         <div class="flex flex-col lg:flex-row gap-6">
             <div class="lg:w-2/5 flex flex-col gap-4 overflow-y-auto max-h-[850px] pr-2">
-                <h2 class="text-xl font-bold border-b border-slate-700 pb-2 sticky top-0 bg-[#0f172a] z-10 pt-2">🎯 今日觸發標的 (1)</h2>
+                <h2 class="text-xl font-bold border-b border-slate-700 pb-2 sticky top-0 bg-[#0f172a] z-10 pt-2">🎯 今日觸發標的 (0)</h2>
 
-                <div class="card p-4 cursor-pointer hover:bg-slate-700 transition shadow" onclick="loadChart('1833.HK')">
-                    <div class="flex justify-between items-center mb-2">
-                        <div class="text-2xl font-black text-white">1833.HK</div>
-                        <div class="text-xs px-2 py-1 rounded border bg-red-900/50 text-red-400 border-red-700">RSI 超跌抄底 (逆勢)</div>
-                    </div>
-                    
-                    <div class="text-xs font-bold text-yellow-400 mb-3 border-b border-slate-700 pb-2">
-                        🔥 最新訊號 (第1天) | RSI: 25.9
-                    </div>
-                    
-                    <div class="grid grid-cols-2 gap-2 mb-3 bg-slate-800 p-2 rounded">
-                        <div class="info-badge">
-                            <span class="text-slate-400 block mb-1">股息殖利率</span>
-                            <span class="text-slate-300 text-sm">0%</span>
-                        </div>
-                        <div class="info-badge">
-                            <span class="text-slate-400 block mb-1">近期業績動能</span>
-                            <span class="text-green-400 font-bold text-sm">強勁成長 (+48.2%)</span>
-                        </div>
-                        <div class="info-badge">
-                            <span class="text-slate-400 block mb-1">52週回撤</span>
-                            <span class="text-red-400 font-bold text-sm">-75.8%</span>
-                        </div>
-                        <div class="info-badge">
-                            <span class="text-slate-400 block mb-1">日成交額</span>
-                            <span class="text-slate-300 font-bold text-sm">33.6M</span>
-                        </div>
-                    </div>
-
-                    <div class="grid grid-cols-3 gap-2 text-center bg-slate-900 p-2 rounded border border-slate-700">
-                        <div>
-                            <div class="text-[10px] text-slate-500">現價進場</div>
-                            <div class="font-bold text-white">$4.55</div>
-                        </div>
-                        <div>
-                            <div class="text-[10px] text-red-400">嚴格止損</div>
-                            <div class="font-bold text-red-400">$4.01</div>
-                        </div>
-                        <div>
-                            <div class="text-[10px] text-green-400">目標止盈</div>
-                            <div class="font-bold text-green-400">$5.47</div>
-                        </div>
-                    </div>
+                <div class="card p-6 text-center text-slate-500">
+                    <p class="text-4xl mb-2">☕</p>
+                    <p>今日無符合條件的標的。</p>
                 </div>
 
             </div>
@@ -111,7 +71,7 @@
     </div>
 
     <script>
-        const signalsData = [{"ticker": "1833.HK", "tv_ticker": "HKEX:1833", "price": 4.55, "type": "RSI \u8d85\u8dcc\u6284\u5e95 (\u9006\u52e2)", "trigger_days": 1, "sl": 4.01, "tp": 5.47, "rsi": 25.9, "dd_52w": -75.8, "turnover_m": 33.6, "div_yield": 0, "earn_label": "\u5f37\u52c1\u6210\u9577 (+48.2%)", "chart_dates": ["07-30", "07-31", "08-03", "08-04", "08-05", "08-06", "08-07", "08-10", "08-11", "08-12", "08-13", "08-14", "08-17", "08-18", "08-19", "08-20", "08-21", "08-24", "08-25", "08-26", "08-27", "08-28", "08-31", "09-01", "09-02", "09-03", "09-04", "09-07", "09-08", "09-09", "09-10", "09-11", "09-14", "09-15", "09-16", "09-17", "09-18", "09-21", "09-22", "09-23", "09-24", "09-25", "09-28", "09-29", "09-30", "10-02", "10-05", "10-06", "10-07", "10-08", "10-09", "10-12", "10-13", "10-14", "10-15", "10-16", "10-20", "10-21", "10-22", "10-23", "10-26", "10-27", "10-28", "10-29", "10-30", "11-02", "11-03", "11-04", "11-05", "11-06", "11-09", "11-10", "11-11", "11-12", "11-13", "11-16", "11-17", "11-18", "11-19", "11-20", "11-23", "11-24", "11-25", "11-26", "11-27", "11-30", "12-01", "12-02", "12-03", "12-04", "12-07", "12-08", "12-09", "12-10", "12-11", "12-14", "12-15", "12-16", "12-17", "12-18"], "chart_prices": [7.75, 7.82, 7.8, 7.83, 7.84, 7.47, 7.68, 7.87, 7.72, 7.7, 7.54, 7.47, 7.4, 7.32, 7.13, 6.58, 6.74, 6.64, 6.64, 6.64, 6.56, 6.47, 6.41, 6.47, 6.35, 6.26, 6.53, 6.59, 6.47, 6.18, 6.11, 6.12, 6.16, 5.99, 5.96, 6.01, 6.18, 6.11, 6.2, 6.1, 6.05, 6.07, 6.01, 6.33, 6.34, 6.16, 6.01, 5.98, 6.01, 5.96, 6.01, 5.89, 5.74, 5.78, 5.82, 5.74, 5.84, 5.8, 5.56, 5.53, 5.49, 5.36, 5.36, 5.28, 5.44, 5.43, 5.45, 5.57, 5.99, 5.91, 5.76, 5.97, 5.76, 5.55, 5.34, 5.3, 5.14, 5.11, 5.01, 4.83, 4.83, 4.78, 4.82, 4.72, 5.02, 5.07, 4.97, 4.86, 4.89, 4.77, 4.84, 4.86, 4.7, 4.76, 4.82, 4.86, 4.8, 4.68, 4.61, 4.55], "chart_sma20": [7.56, 7.58, 7.59, 7.62, 7.63, 7.63, 7.64, 7.66, 7.66, 7.68, 7.67, 7.66, 7.65, 7.63, 7.61, 7.56, 7.53, 7.48, 7.44, 7.38, 7.32, 7.25, 7.18, 7.11, 7.04, 6.98, 6.92, 6.86, 6.8, 6.72, 6.65, 6.58, 6.52, 6.45, 6.39, 6.37, 6.34, 6.31, 6.29, 6.26, 6.24, 6.22, 6.2, 6.19, 6.19, 6.18, 6.16, 6.13, 6.1, 6.09, 6.09, 6.08, 6.06, 6.05, 6.04, 6.02, 6.01, 5.99, 5.96, 5.93, 5.9, 5.87, 5.84, 5.78, 5.74, 5.7, 5.67, 5.65, 5.65, 5.65, 5.64, 5.64, 5.64, 5.63, 5.61, 5.58, 5.55, 5.51, 5.49, 5.45, 5.42, 5.39, 5.36, 5.34, 5.31, 5.3, 5.27, 5.24, 5.18, 5.12, 5.08, 5.02, 4.97, 4.93, 4.91, 4.88, 4.87, 4.84, 4.82, 4.81], "chart_lbb": [7.24, 7.25, 7.24, 7.31, 7.3, 7.32, 7.32, 7.34, 7.35, 7.38, 7.36, 7.36, 7.32, 7.27, 7.19, 6.93, 6.8, 6.66, 6.53, 6.43, 6.32, 6.21, 6.11, 6.05, 5.98, 5.88, 5.86, 5.89, 5.9, 5.89, 5.87, 5.88, 5.9, 5.92, 5.92, 5.87, 5.87, 5.86, 5.86, 5.86, 5.85, 5.83, 5.82, 5.83, 5.83, 5.82, 5.83, 5.86, 5.89, 5.87, 5.86, 5.84, 5.78, 5.74, 5.72, 5.68, 5.66, 5.63, 5.57, 5.5, 5.43, 5.34, 5.27, 5.22, 5.22, 5.2, 5.19, 5.18, 5.19, 5.19, 5.21, 5.2, 5.2, 5.19, 5.16, 5.12, 5.06, 5.01, 4.93, 4.83, 4.73, 4.65, 4.58, 4.5, 4.47, 4.45, 4.41, 4.37, 4.38, 4.38, 4.39, 4.47, 4.52, 4.57, 4.59, 4.63, 4.64, 4.63, 4.61, 4.56]}];
+        const signalsData = [];
         let myChart = null;
 
         function loadChart(ticker) {
